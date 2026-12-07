@@ -1,0 +1,771 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Tango line</title>
+<link rel="icon" type="images/t.png" href="images/t.png" sizes="20x20" />
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+ <nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header head1">
+     <a href="index.html"> <img src="images/modal logo.png"></a>
+    </div>
+    <ul class="nav navbar-nav menu">
+      <li class="active"><a href="index.html" >Home</a></li>
+      <li><a href="pages/gallery.html">Gallery</a></li>
+      <li><a href="pages/compare.html">Compare</a></li>
+      
+      <li class="dropdown">
+        <a class="dropdown-toggle" data-toggle="dropdown" href="#">Brands
+        <span class="caret"></span></a>
+        <ul class="dropdown-menu min">
+          <li><a href="pages/sony brand.html">Sony</a></li>
+          <li><a href="pages/xbox brand.html">Xbox</a></li>
+          <li><a href="pages/sega brand.html">Sega</a></li>
+          <li><a href="pages/Nintendo brands.html">Nintendo</a></li>
+        </ul>
+      </li>
+      <li><a href="pages/blog.html">Blogs</a></li>
+      <li><a href="pages/about us.html">About</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+      
+    </ul>
+   
+  <div class="A3">
+   <button type="button" class="btn btn-primary button"  data-toggle="modal" data-target="#myModal" ><span class="glyphicon glyphicon-log-in"></span> Login</button>
+</div>
+
+    
+  </div>
+</nav>
+
+
+ <div class="container">
+  <!-- Trigger the modal with a button -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header head">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <img src="images/modal logo.png">
+           <h3>Sign in</h3>
+           <h4>to continue to gmail</h4>
+        </div>
+        <div class="modal-body body">
+         <div class="container">
+         <h6><b>Email or Password</b></h6>
+          <form class="fom">
+    <div class="input-group">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-user"></i></span>
+      <input id="email" type="email" class="form-control" name="email" placeholder="Email" style="width:400px;" required>
+    </div>
+    <div class="input-group" style="margin-top:20px;">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-lock"></i></span>
+      <input id="password"  type="password" class="form-control" name="password" placeholder="Password" style="width:400px;">
+    </div>
+    <br>
+    
+  </form>
+  
+    
+    <p class="para">Not your computer? Use Guest mode to sign in privately.</p>
+  
+         </div>
+        </div>
+
+
+        
+        <div class="modal-footer foot">
+        <div class="col-sm-3 A3">
+           
+          </div>
+        
+          <div class="col-sm-3 A3">
+           
+          </div>
+          <div class="col-sm-3 A3">
+           
+          </div>
+        
+        <div class="col-sm-3 A3">
+         <button type="button" class="btn btn-default" data-dismiss="modal" onclick="abc()">Sign in</button>
+         </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+ 
+ <script>
+            function abc() {
+                location.href = "pages/membership.html";}
+      </script>
+
+<script>
+
+// Focus = Changes the background color of input to yellow
+function focusFunction() {
+    document.getElementById("myInput").style.background = "yellow";
+}
+
+// No focus = Changes the background color of input to red
+function blurFunction() {
+    document.getElementById("myInput").style.background = "red";
+}
+</script>
+
+  <div id="myCarousel" class="carousel slide" data-ride="carousel">
+    
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner  banner">
+      <div class="item active">
+        <img src="images/banner4.jpg" alt="Los Angeles" style="width:100%; height:500px;">
+      </div>
+
+      <div class="item">
+        <img src="images/banner2.jpg" alt="Chicago" style="width:100%; height:500px;">
+      </div>
+    
+      <div class="item">
+        <img src="images/ssss.png" alt="New york" style="width:100%; height:500px;">
+      </div>
+      
+      <div class="item">
+        <img src="images/banner5.jpg" alt="New york" style="width:100%; height:500px;">
+      </div>
+      
+      <div class="item">
+        <img src="images/banner6.jpg" alt="New york" style="width:100%; height:500px;">
+      </div>
+      
+      <div class="item">
+        <img src="images/banner7.jpg" alt="New york" style="width:100%; height:500px;">
+      </div>
+      
+    </div>
+
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+
+
+<div class="cont" style="background-color:#eeede9">
+<div class="container">
+  <div class="wrapper">
+   <div class="row">
+    <div class="col-sm-6">
+     <section>
+     <img src="images/banner_gfclub.png">
+     </section>
+    </div>
+     <div class="col-sm-6">
+     <section>
+     <img src="images/banner_flp.png">
+     </section>
+    </div>
+   </div>
+    </div>
+</div>
+  </div> 
+  
+  <div class="cont" style="background-color:#eeede9">
+   <div class="container">
+   <div class="row r1"> 
+     <h3>Popular On Brands</h3>
+    <div class="col-sm-3">
+   <a href="pages/sony brand.html"> <img src="images/pop_mobilecards.png"></a>
+    </div>
+     <div class="col-sm-3">
+       <a href="pages/xbox brand.html"> <img src="images/pop_gamecards.png"></a>
+    </div>
+     <div class="col-sm-3">
+      <a href="pages/sega brand.html">  <img src="images/pop_items.png"></a>
+     
+    </div>
+     <div class="col-sm-3">
+       <a href="pages/Nintendo brands.html"> <img src="images/pop_movies.png"></a>
+    </div>
+    </div>
+   </div>
+   </div>
+   
+   <div class="co">
+    <div class="container">
+     <div class="row">
+     <div class="col-sm-3 A3">
+      <section>
+       <h2>In-Game Items </h2>
+       <a href="#"><img src="images/home_category_skins.jpg"></a>
+      </section>
+      </div>
+      <div class="col-sm-9 A9">
+      <div class="gallery gal">
+      
+  <a target="_blank" href="img_5terre.jpg">
+    <img src="images/download.jpg" alt="5Terre" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Counter strike 1.7 condition zero</h4>
+  <p><a href="#" style="font-size:14px; cursor:pointer" onclick="openNav()">Read More</a></p> 
+
+  
+<div id="myNav" class="overlay or">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content orc">
+   <h1>Discription</h1>
+   <p>The series began on Windows in 1999 with the first game, Counter-Strike.<br />It was initiallye released as a modification  ("mod") for Half-Life<br /> and designed by Minh "Gooseman" Le and Jess "Cliffe" Cliffe before<br /> the rights to thgame's intellectual property were acquired by Valve e <br />Corporation, the developers of Half-Life.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav() {
+  document.getElementById("myNav").style.width = "100%";
+}
+
+function closeNav() {
+  document.getElementById("myNav").style.width = "0%";
+}
+</script>
+   
+  </div>
+</div>
+
+<div class="gallery gal">
+  <a target="_blank" href="img_forest.jpg">
+    <img src="images/images (1).jpg" alt="Forest" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Call of duty zombie</h4>
+    <p><a href="#"  style="font-size:14px; cursor:pointer" onclick="openNav1()">Read More</a></p>  
+    
+    <div id="myNav1" class="overlay or1">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav1()">&times;</a>
+  <div class="overlay-content orc1">
+   <h1>Discription</h1>
+   <p>Zombies, originally known as Nazi Zombies, is a game mode appearing in Treyarch <br />games that first appeared in Call of Duty: World at War. It became highly popular <br />upon the game's release, and returned in its sequels Call of Duty: Black<br /> Ops, Call of Duty: Black Ops II and again in Call of Duty: Black Ops III.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav1() {
+  document.getElementById("myNav1").style.width = "100%";
+}
+
+function closeNav1() {
+  document.getElementById("myNav1").style.width = "0%";
+}
+</script>
+    
+  </div>
+</div>
+
+<div class="gallery gal">
+  <a target="_blank" href="img_lights.jpg">
+    <img src="images/images (2).jpg" alt="Northern Lights" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Barbie spy squad 2015</h4>
+  <p><a href="#" style="font-size:14px; cursor:pointer" onclick="openNav2()">Read More</a></p> 
+  
+    <div id="myNav2" class="overlay or2">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav2()">&times;</a>
+  <div class="overlay-content orc2">
+   <h1>Discription</h1>
+   <p>Tumble into action with Secret Agent dolls from Barbie Spy Squad and<br /> help save the day! In the action-adventure film, Barbie, a world-class gymnast, is <br /> recruited to be a world-class secret agent along with her friends<br /> Teresa and Renee.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav2() {
+  document.getElementById("myNav2").style.width = "100%";
+}
+
+function closeNav2() {
+  document.getElementById("myNav2").style.width = "0%";
+}
+</script>
+  
+  </div>
+</div>
+
+<div class="gallery gal" >
+  <a target="_blank" href="img_mountains.jpg">
+    <img src="images/images.jpg" alt="Mountains" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Real Football 2018</h4>
+  <p><a href="#" style="font-size:14px; cursor:pointer" onclick="openNav3()">Read More</a></p> 
+  
+  
+    <div id="myNav3" class="overlay or3">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav3()">&times;</a>
+  <div class="overlay-content orc3">
+   <h1>Discription</h1>
+   <p>FIFA. ... The Fédération Internationale de Football Association (FIFA /ˈfiːfə/ FEEF-ə; <br />French for "International Federation of Association Football") is an organization<br /> which describes itself as an international governing body of association <br />football, futsal, and beach soccer.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav3() {
+  document.getElementById("myNav3").style.width = "100%";
+}
+
+function closeNav3() {
+  document.getElementById("myNav3").style.width = "0%";
+}
+</script>
+  
+  </div>
+</div>
+
+   <div class="col-sm-9 a9">
+  <p>Buy and sell in-game items & skins with ease and confidence on the Gameflip Marketplace. Shop for the best prices on <span style="color:black">Rocket League, Fortnite, CS:GO,</span> items all in one place. Sell your skins the way you want with either instant bot delivery or our coordinated transfer process so you can hold on to your skins till you sell.</p>
+   </div>
+   <div class="col-sm-3 a3">
+   <p><a href="pages/view more.html">View More</a></p>
+   </div>
+
+</div>
+     </div>
+    </div>
+   </div>
+   
+
+   
+      <div class="co">
+    <div class="container">
+     <div class="row">
+     <div class="col-sm-3 A3">
+      <section>
+       <h2>Gift Cards </h2>
+       <a href="#"><img src="images/gift card.jpg"></a>
+      </section>
+      </div>
+      <div class="col-sm-9 A9">
+      <div class="gallery gal">
+      
+  <a target="_blank" href="img_5terre.jpg">
+    <img src="images/cricket image.jpg" alt="5Terre" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Real cricket game 2018</h4>
+  <p><a href="#"  style="font-size:14px; cursor:pointer" onclick="openNav4()">Read More</a></p> 
+  
+    
+    <div id="myNav4" class="overlay or4">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav4()">&times;</a>
+  <div class="overlay-content orc4">
+   <h1>Discription</h1>
+   <p>Cricket. ... Cricket is a bat-and-ball game played between two teams<br /> of eleven players on a field at the centre of which is a 20-metre<br /> (22-yard) pitch with a wicket at each end, each <br />comprising a bail balanced on three stumps.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav4() {
+  document.getElementById("myNav4").style.width = "100%";
+}
+
+function closeNav4() {
+  document.getElementById("myNav4").style.width = "0%";
+}
+</script>
+   
+  </div>
+</div>
+
+<div class="gallery gal">
+  <a target="_blank" href="img_forest.jpg">
+    <img src="images/candy crush.jpg" alt="Forest" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Candy crush saga game</h4>
+    <p><a href="#"   style="font-size:14px; cursor:pointer" onclick="openNav5()">Read More</a></p> 
+    
+       
+    <div id="myNav5" class="overlay or5">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav5()">&times;</a>
+  <div class="overlay-content orc4">
+   <h1>Discription</h1>
+   <p>Candy Crush Saga is a free-to-play match-three puzzle video game released<br /> by King on April 12, 2012, for Facebook; other versions for iOS, Android, Windows <br />Phone, and Windows 10 followed. It is a variation of <br />their browser game Candy Crush.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav5() {
+  document.getElementById("myNav5").style.width = "100%";
+}
+
+function closeNav5() {
+  document.getElementById("myNav5").style.width = "0%";
+}
+</script>
+   
+    
+     
+  </div>
+</div>
+
+<div class="gallery gal">
+  <a target="_blank" href="img_lights.jpg">
+    <img src="images/snow brows.jpg" alt="Northern Lights" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Snow brows two player games</h4>
+  <p><a href="#"   style="font-size:14px; cursor:pointer" onclick="openNav6()">Read More</a></p> 
+      
+    <div id="myNav6" class="overlay or6">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav6()">&times;</a>
+  <div class="overlay-content orc7">
+   <h1>Discription</h1>
+   <p>Candy Crush Saga is a free-to-play match-three puzzle video game released<br /> by King on April 12, 2012, for Facebook; other versions for iOS, Android, Windows <br />Phone, and Windows 10 followed. It is a variation of <br />their browser game Candy Crush.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav6() {
+  document.getElementById("myNav6").style.width = "100%";
+}
+
+function closeNav6() {
+  document.getElementById("myNav6").style.width = "0%";
+}
+</script>
+   
+    
+     
+  
+  
+  </div>
+</div>
+
+<div class="gallery gal" >
+  <a target="_blank" href="img_mountains.jpg">
+    <img src="images/king of fighter.jpg" alt="Mountains" width="600" height="500">
+  </a>
+  <div class="desc"><h4>King of fighter 2018</h4>
+  <p><a href="#"  style="font-size:14px; cursor:pointer" onclick="openNav7()">Read More</a></p> 
+  
+       
+    <div id="myNav7" class="overlay or7">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav7()">&times;</a>
+  <div class="overlay-content orc7">
+   <h1>Discription</h1>
+   <p>The King of Fighters XIV is a fighting game in The King of Fighters video game <br />series developed and published in Japan by SNK. It was developed for the PlayStation <br /> 4 and released in August 2016. Atlus USA and Deep Silver published <br /> the game in North America and Europe, respectively.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav7() {
+  document.getElementById("myNav7").style.width = "100%";
+}
+
+function closeNav7() {
+  document.getElementById("myNav7").style.width = "0%";
+}
+</script>
+   
+    
+     
+  
+  </div>
+</div>
+
+   <div class="col-sm-9 a9">
+  <p>Buy and sell in-game items & skins with ease and confidence on the Gameflip Marketplace. Shop for the best prices on <span style="color:black">Rocket League, Fortnite, CS:GO,</span> items all in one place. Sell your skins the way you want with either instant bot delivery or our coordinated transfer process so you can hold on to your skins till you sell.</p>
+   </div>
+   <div class="col-sm-3 a3">
+   <p><a href="pages/view more.html">View More</a></p>
+   </div>
+
+</div>
+     </div>
+    </div>
+   </div>
+   
+      <div class="co">
+    <div class="container">
+     <div class="row">
+     <div class="col-sm-3 A3">
+      <section>
+       <h2>Video Games </h2>
+       <a href="#"><img src="images/video game.jpg"></a>
+      </section>
+      </div>
+      <div class="col-sm-9 A9">
+      <div class="gallery gal">
+      
+  <a target="_blank" href="img_5terre.jpg">
+    <img src="images/need for speed.jpg" alt="5Terre" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Need for speed latest version</h4>
+  <p><a href="#"  style="font-size:14px; cursor:pointer" onclick="openNav8()">Read More</a></p> 
+  
+     <div id="myNav8" class="overlay or8">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav8()">&times;</a>
+  <div class="overlay-content orc8">
+   <h1>Discription</h1>
+   <p>Tobey Marshall (Aaron Paul), a mechanic, races muscle cars in an underground circuit. <br />Struggling to keep his business afloat, he reluctantly partners with wealthy<br /> but treacherous Dino Brewster (Dominic Cooper). However, Dino frames Tobey for a<br /> crime that sends him to prison. Two years later, </p>
+  </div>
+</div>
+
+
+<script>
+function openNav8() {
+  document.getElementById("myNav8").style.width = "100%";
+}
+
+function closeNav8() {
+  document.getElementById("myNav8").style.width = "0%";
+}
+</script>
+   
+  </div>
+</div>
+
+<div class="gallery gal">
+  <a target="_blank" href="img_forest.jpg">
+    <img src="images/tekken 3.jpg" alt="Forest" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Tekken 3 prime edition</h4>
+    <p><a href="#"   style="font-size:14px; cursor:pointer" onclick="openNav9()">Read More</a></p> 
+    
+     
+     <div id="myNav9" class="overlay or9">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav9()">&times;</a>
+  <div class="overlay-content orc9">
+   <h1>Discription</h1>
+   <p>Tekken 3 (Japanese: 鉄拳3) is a fighting game, the third installment in the Tekken series<br />. It was released in arcades in March 1997, and for the PlayStation in 1998<br />. The original arcade version of the game was released in 2005 for<br /> the PlayStation 2 as part of Tekken 5's Arcade History mode.</p>
+  </div>
+</div>
+
+
+<script>
+function openNav9() {
+  document.getElementById("myNav9").style.width = "100%";
+}
+
+function closeNav9() {
+  document.getElementById("myNav9").style.width = "0%";
+}
+</script>
+     
+  </div>
+</div>
+
+<div class="gallery gal">
+  <a target="_blank" href="img_lights.jpg">
+    <img src="images/bubble shooter.jpg" alt="Northern Lights" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Puzzle bubble shooter game 2</h4>
+  <p><a href="#"  style="font-size:14px; cursor:pointer" onclick="openNav10()">Read More</a></p> 
+  
+      
+     <div id="myNav10" class="overlay or10">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav10()">&times;</a>
+  <div class="overlay-content orc10">
+   <h1>Discription</h1>
+   <p>Bubble Shooter is defined as a puzzle/shooter computer game originally <br />developed for Microsoft Windows by Absolutist Games in 2000. ... The general concept of the Bubble<br /> Shooter game is to make combinations of 3 or more or the same <br />colored bubbles disappear, or pop, by shooting them. </p>
+  </div>
+</div>
+
+
+<script>
+function openNav10() {
+  document.getElementById("myNav10").style.width = "100%";
+}
+
+function closeNav10() {
+  document.getElementById("myNav10").style.width = "0%";
+}
+</script>
+     
+  </div>
+</div>
+
+<div class="gallery gal" >
+  <a target="_blank" href="img_mountains.jpg">
+    <img src="images/metal slug.jpg" alt="Mountains" width="600" height="500">
+  </a>
+  <div class="desc"><h4>Metal slug defensive 2018</h4>
+  <p><a href="#"  style="font-size:14px; cursor:pointer" onclick="openNav11()">Read More</a></p> 
+  
+       
+     <div id="myNav11" class="overlay or11">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav11()">&times;</a>
+  <div class="overlay-content orc11">
+   <h1>Discription</h1>
+   <p>Super Vehicle-001: Metal Slug (メタルスラッグ Metaru Suraggu), more commonly known as simply Metal Slug,<br /> is a run and gun video game developed and originally released by Nazca <br />Corporation and later published by SNK. It was originally released in <br />1996 for the Neo Geo MVS arcade platform. </p>
+  </div>
+</div>
+
+
+<script>
+function openNav11() {
+  document.getElementById("myNav11").style.width = "100%";
+}
+
+function closeNav11() {
+  document.getElementById("myNav11").style.width = "0%";
+}
+</script>
+  
+  </div>
+</div>
+
+   <div class="col-sm-9 a9">
+  <p>Buy and sell in-game items & skins with ease and confidence on the Gameflip Marketplace. Shop for the best prices on <span style="color:black">Rocket League, Fortnite, CS:GO,</span> items all in one place. Sell your skins the way you want with either instant bot delivery or our coordinated transfer process so you can hold on to your skins till you sell.</p>
+   </div>
+   <div class="col-sm-3 a3">
+   <p><a href="pages/view more.html">View More</a></p>
+   </div>
+
+</div>
+     </div>
+    </div>
+   </div>
+   
+      
+     
+   <div class="article">
+     <div class="container">
+       <div class="row">
+         <div class="col-sm-3 a3">
+          <section>
+          <img src="images/pic1.png">
+           <h3>Collectibles</h3>
+           <p>Gameflip is a great place for hobby collections, including figures, toys, trading cards, and memorabilia from your favorite pop culture and video games. Our gamer centric collectibles feature array of <span style="color:black">Pop!</span> <span style="color:black">Vinyls</span>, <span style="color:black">Amiibos</span>, and <span style="color:black">Skylanders</span> figures.</p>
+           <h5><a href="pages/shop for collectible.html">Shop for Collectibles <span class="glyphicon glyphicon-chevron-right"></span></a></h5>
+           
+          </section>
+         </div>
+         <div class="col-sm-3 a3">
+          <section>
+          <img src="images/pic2.png">
+          <h3>Accessories</h3>
+          <p>Make the most out of your gaming experience with our wide selection of accessories for your PS4, Xbox One, Nintendo Switch, and retro consoles. Find everything from <span style="color:black">controllers</span>, <span style="color:black">headsets</span>, battery packs, cables and more to complete your gaming setup.</p>
+          <h5><a href="pages/shop for accessories.html">Shop for Accessories <span class="glyphicon glyphicon-chevron-right"></span></a></h5>
+          
+          </section>
+         </div>
+         <div class="col-sm-3 a3">
+          <section>
+          <img src="images/pic3.png">
+          <h3>Consoles</h3>
+          <p>Looking to get that latest console, or pick up an old retro favorite? Gameflip has you covered from the current-gen consoles: <span style="color:black">PS4</span>,<span style="color:black"> Xbox One</span>, <span style="color:black">Nintendo Switch</span>, and the classic consoles like: <span style="color:black">Nintendo 64</span>, <span style="color:black">Sega Genesis</span>, PlayStation, and Xbox.</p>
+          <h5><a href="pages/shop for consoles.html">Shop for Consoles <span class="glyphicon glyphicon-chevron-right"></span></a></h5>
+          
+          </section>
+         </div>
+         <div class="col-sm-3 a3">
+          <section>
+          <img src="images/pic4.png">
+          <h3>Video Game</h3>
+          <p>Movies are a great way to relax and escape, and on Gameflip, you can find great deals on Blu-ray, DVDs, and UltraViolet movies. Build out your personal movie library with physical discs or on digital platform like VUDU, Flixter, iTunes, and more.</p>
+          
+          <h5><a href="pages/shop for video games.html">Shop for Video Games <span class="glyphicon glyphicon-chevron-right"></span></a></h5>
+          </section>
+         </div>
+       </div>
+     </div>  
+   </div>
+ <div class="art">
+   <div class="container">
+    <div class="row">
+     
+     </div>
+     </div>
+   </div>
+   
+   <footer>
+    <div class="container">
+     <div class="row">
+        <div class="col-sm-3 a3">
+         <a href="index.html"><img src="images/A LOGO.png" class="img1"></a>
+        </div>
+        <div class="col-sm-3 a3">
+         <h3>Go TO</h3>
+         <p><a href="index.html">Home</a></p>
+         <p><a href="pages/gallery.html">Gallery</a></p>
+        
+         <p><a href="pages/blog.html">Blogs</a></p>
+          <p><a href="pages/about us.html">About</a></p>
+           <p><a href="pages/contact.html">Contact</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Resources</h3>
+        <p><a href="pages/help center.html">Help Center</a></p>
+         <p><a href="pages/guideline.html">Guidelines</a></p>
+         <p><a href="pages/forum.html">Forum</a></p>
+         <p><a href="pages/terms.html">Term Policy</a></p>
+         <p><a href="pages/footer page.html">Developer API</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Join our community</h3>
+        <a href="https://www.facebook.com/"><img src="images/social-facebook-white.png" /></a>
+        <a href="https://www.instagram.com/"><img src="images/social-instagram-white.png" /></a>
+        <a href="https://www.titter.com/"><img src="images/social-twitter-white.png" /></a>
+        <a href="https://www.steam.com/"><img src="images/social-steam-white.png" /></a>
+        <a href="https://www.reddit.com/"><img src="images/social-reddit-whitepng.png" /></a>
+        <h4>Our Mobile Apps</h4>
+        <a href="https://play.google.com/store?hl=en"><img src="images/download-apple.png" class="img"></a>
+        <a href="https://play.google.com/store?hl=en"><img src="images/download-google.png" class="img"></a>
+       
+        </div>
+        
+     </div>
+     
+      <br><br><hr>
+      
+      <div class="row row1">
+       <p>Copyright © 2015-2018 ijji, Inc. All rights reserved. About Us |Terms of Use|Privacy Policy| Press|TANGO LINE Token</p>
+      <a href="https://usa.visa.com/pay-with-visa/find-card/apply-credit-card"><img src="images/icon_payment_logos.png" /></a>
+      </div>
+     
+    </div>
+   </footer>
+
+<script>
+function bigImg(x) {
+    x.style.height = "50px";
+    x.style.width = "50px";
+}
+
+function normalImg(x) {
+    x.style.height = "47px";
+    x.style.width = "47px";
+}
+</script>
+
+
+
+</body>
+</html>
