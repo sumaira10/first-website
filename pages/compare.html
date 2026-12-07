@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Compare</title>
+<link rel="icon" type="../images/t.png" href="../images/t.png" sizes="20x20" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+
+<link rel="stylesheet" href="compare.css">
+</head>
+
+<body>
+
+ <nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header head1">
+     <a href="..\index.html"> <img src="../images/modal logo.png"></a>
+    </div>
+    <ul class="nav navbar-nav menu">
+      <li><a href="..\index.html" >Home</a></li>
+      <li><a href="../pages/gallery.html">Gallery</a></li>
+      <li class="active"><a href="../pages/compare.html">Compare</a></li>
+      
+      <li class="dropdown">
+        <a class="dropdown-toggle" data-toggle="dropdown" href="#">Brands
+        <span class="caret"></span></a>
+        <ul class="dropdown-menu min">
+          <li><a href="../pages/sony brand.html">Sony</a></li>
+          <li><a href="../pages/xbox brand.html">Xbox</a></li>
+          <li><a href="../pages/sega brand.html">Sega</a></li>
+          <li><a href="../pages/Nintendo brands.html">Nintendo</a></li>
+        </ul>
+      </li>
+      <li><a href="../pages/blog.html">Blogs</a></li>
+      <li><a href="../pages/about us.html">About</a></li>
+      <li><a href="../pages/contact.html">Contact</a></li>
+      
+    </ul>
+   
+  <div class="A3">
+   <button type="button" class="btn btn-primary button"  data-toggle="modal" data-target="#myModal" ><span class="glyphicon glyphicon-log-in"></span> Login</button>
+</div>
+
+    
+  </div>
+</nav>
+
+
+
+ 
+ <div class="container">
+  <!-- Trigger the modal with a button -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header head">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <img src="../images/modal logo.png">
+           <h3>Sign in</h3>
+           <h4>to continue to gmail</h4>
+        </div>
+        <div class="modal-body body">
+         <div class="container">
+         <h6><b>Email or Password</b></h6>
+          <form class="fom">
+    <div class="input-group">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-user"></i></span>
+      <input id="email" type="email" class="form-control" name="email" placeholder="Email" style="width:400px;" required>
+    </div>
+    <div class="input-group" style="margin-top:20px;">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-lock"></i></span>
+      <input id="password"  type="password" class="form-control" name="password" placeholder="Password" style="width:400px;">
+    </div>
+    <br>
+    
+  </form>
+  
+    
+    <p class="para">Not your computer? Use Guest mode to sign in privately.</p>
+  
+         </div>
+        </div>
+
+
+        
+        <div class="modal-footer foot">
+        <div class="col-sm-3 A3">
+           
+          </div>
+        
+          <div class="col-sm-3 A3">
+           
+          </div>
+          <div class="col-sm-3 A3">
+           
+          </div>
+        
+        <div class="col-sm-3 A3">
+         <button type="button" class="btn btn-default" data-dismiss="modal" onclick="abc()">Sign in</button>
+         </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+ 
+ <script>
+            function abc() {
+                location.href = "../pages/membership.html";}
+      </script>
+
+
+ <div class="ahmed">
+   <div class="container-fluid">
+   <div class="row">
+
+<img src="../images/lil.jpg" style="width:100%; height:700px">
+<div class="content">
+    <h1 style="text-align:center;">Compare the games</h1>
+    
+  </div>
+   </div>
+   </div>
+ </div>
+
+
+<div class="man">
+<div class="container">
+  
+
+
+    <div  class="col-sm-5" style=" display:block"> 
+
+<form>
+<input type="text" list="compare" id="abc" style=" margin-top:10px; width:300px; height:30px; text-align:center; font-size:20px; color:white; background-color:rgba(0,0,0,0.7); border:2px solid white;" placeholder="Action">
+<datalist id="compare">
+<option value="mockingjay">
+<option value="pacman">
+<option value="assassin's greed">
+<option value="game of thrones">
+<option value="call of duty">
+<option value="devil may cry">
+<option value="counter strike">
+<option value="king of fighter">
+<option value="tekken 3">
+<option value="darksiders">
+</datalist>
+<p id="ans" style="color:white"></p>
+</div>
+
+
+    <div  class="col-sm-2" style=" display:block;"> 
+
+<input type="Button"class="btn"  style="border: 2px solid white; background-color:#138182d1; color:white; font-size:20px;float:right; margin-right:100px; " onClick="both()" value="Compare"><br>
+
+</form>
+</div>
+
+
+    <div  class="col-sm-5" style=" display:block;"> 
+
+<input type="text" list="Compare1" id="abc1" style=" margin-top:10px; width:300px; height:30px;  text-align:center; font-size:20px; color:white; background-color:rgba(0,0,0,0.7); border:2px solid white;" placeholder="Sports and Racing" >
+<datalist id="Compare1">
+<option value="super mario">
+<option value="football">
+<option value="need for speed">
+<option value="spider man">
+<option value="candy crush">
+<option value="real cricket"> 
+<option value="snow brows">
+<option value="barbie spy squad">
+<option value="bubble shooter">
+<option value="angry bird"> 
+
+</datalist>
+
+<p id="ans1" style="color:white"></p>
+ </div>
+
+</div>
+</div>
+<script>
+
+function fun1(){
+	
+	var a=document.getElementById("abc").value;
+	
+	if(a=="mockingjay"){
+		document.getElementById("ans").innerHTML="<img src='../images/banner4.jpg' height=300 width=300><br>Key Features<br> Brand Name:sony <br>Volume:120ml <br>windows:7,8,10 <br>ram:10gb <br>price:70$ ";
+		}
+	
+	
+	else if(a=="pacman"){
+		document.getElementById("ans").innerHTML="<img src='../images/banner2.jpg' height=300 width=300><br>Key Features<br> Brand Name:sony<br>windows:7,8 <br>ram:12gb<br>price:59$ ";
+		}
+		
+		
+	else if(a=="assassin's greed"){
+		document.getElementById("ans").innerHTML="<img src='../images/assian.jpg' height=300 width=300><br>specifications<br> Brand Name:sony <br>windows:8,10 <br>ram:4gb <br>price:59$ ";
+		}
+         else if(a=="game of thrones"){
+		document.getElementById("ans").innerHTML="<img src='../images/banner5.jpg' height=300 width=300><br>specifications<br> Brand Name:sony <br>windows:7,8,10 <br>ram:8gb <br>price:57$ ";
+		}
+         else if(a=="call of duty"){
+		document.getElementById("ans").innerHTML="<img src='../images/banner6.jpg' height=300 width=300><br>specifications<br> Brand Name:sony <br>windows:7,10 <br>ram:6gb <br>price:95$ ";
+		}
+          else if(a=="devil may cry"){
+		document.getElementById("ans").innerHTML="<img src='../images/banner7.jpg' height=300 width=300><br>specifications<br> Brand Name:microsoft<br>windows:7,8,10 <br>ram:12gb <br>price:59$ ";
+		}
+         else if(a=="counter strike"){
+		document.getElementById("ans").innerHTML="<img src='../images/cou.png' height=300 width=300><br>specifications<br> Brand Name:microsoft<br>windows:7 <br>ram:5gb<br>price:70$ ";
+		}
+          else if(a=="king of fighter"){
+		document.getElementById("ans").innerHTML="<img src='../images/king of fighter.jpg' height=300 width=300><br>specifications<br> Brand Name:microsoft<br>windows:8 <br>ram:8gb<br>price:70$ ";
+		}
+          else if(a=="tekken 3"){
+		document.getElementById("ans").innerHTML="<img src='../images/tekken 3.jpg' height=300 width=300><brspecifications<br> Brand Name:nintendo<br> windows:7,8 <br>ram:4gb<br>price:59$ ";
+		}
+          else if(a=="darksiders"){
+		document.getElementById("ans").innerHTML="<img src='../images/da.jpg' height=300 width=300><br>specifications<br> Brand Name:nintendo <br>windows:7,10 <br>ram:4gb <br>price:90$ ";
+		}	
+         	
+	else{
+		
+		document.getElementById("ans").innerHTML="Invalid";
+		}
+	
+	
+	}
+
+ 
+
+function fun2(){
+	
+	var b=document.getElementById("abc1").value;
+	
+	if(b=="super mario"){
+		document.getElementById("ans1").innerHTML="<img src='../images/ma.jpg' height=300 width=300><br>specifications<br> Brand Name:nintendo <br>windows:7,8 <br>ram:4gb<br>price:59$ ";
+		}
+	
+	
+	else if(b=="football"){
+		document.getElementById("ans1").innerHTML="<img src='../images/fif.jpg' height=300 width=300><br>specifications<br> Brand Name:nintendo <br>windows:7,8,10 <br>ram:5gb:Long Lasting <br>price:59$ ";
+		}
+		
+		
+	else if(b=="angry bird"){
+		document.getElementById("ans1").innerHTML="<img src='../images/angr.jpg' height=300 width=300><br>specifications<br> Brand Name:microsoft <br>windows:7 <br>ram:3gb:Long Lasting <br>price:59$";
+		}
+        else if(b=="need for speed"){
+		document.getElementById("ans1").innerHTML="<img src='../images/need for speed.jpg' height=300 width=300><br>specifications<br> Brand Name:microsoft <br>windows:8 <br>ram:6gb:Long Lasting <br>price:59$";
+		}
+        else if(b=="spider man"){
+		document.getElementById("ans1").innerHTML="<img src='../images/spi.jpg' height=300 width=300><br>specifications<br> Brand Name:sony<br>windows:7,8 <br>ram:7gb:Long Lasting <br>price:70$";
+		}
+        else if(b=="candy crush"){
+		document.getElementById("ans1").innerHTML="<img src='../images/candy crush.jpg' height=300 width=300><br>specifications<br> Brand Name:sony<br>windows:7,8,10 <br>ram:8gb:Long Lasting <br>price:57$ ";
+		}
+        else if(b=="real cricket"){
+		document.getElementById("ans1").innerHTML="<img src='../images/cri.png' height=300 width=300><br>specifications<br> Brand Name:microsoft <br>windows:7,8 <br>ram:9gb:Long Lasting <br>price:70$ ";
+		}
+        else if(b=="snow brows"){
+		document.getElementById("ans1").innerHTML="<img src='../images/snow back.jpg' height=300 width=300><br>specifications<br> Brand Name:sony<br>windows:7,8 <br>ram:4gb:Long Lasting <br>price:70$";
+		}
+        else if(b=="barbie spy squad"){
+		document.getElementById("ans1").innerHTML="<img src='../images/bari.jpg' height=300 width=300><br>specifications<br> Brand Name:nintendo <br>windows:8,10 <br>ram:10gb:Long Lasting <br>price:70$ ";
+		}
+        else if(b=="bubble shooter"){
+		document.getElementById("ans1").innerHTML="<img src='../images/bubble.jpg' height=300 width=300><br>specifications<br> Brand Name:nintendo<br>windows:7,8 <br>ram:10gb:Long Lasting <br>price:70$ ";
+		}		
+	else{
+		
+		document.getElementById("ans1").innerHTML="Invalid";
+		}
+	
+	
+	}
+
+function both(){
+    fun1();
+    fun2();
+}
+
+</script>
+<br><br><br><br>
+
+</div>
+</div>
+
+
+
+  <div class="art">
+   <div class="container">
+    <div class="row">
+     
+     </div>
+     </div>
+   </div>
+   
+   <footer>
+    <div class="container">
+     <div class="row">
+        <div class="col-sm-3 a3">
+         <a href="..\index.html"><img src="../images/A LOGO.png" class="img1"></a>
+        </div>
+        <div class="col-sm-3 a3">
+         <h3>Go TO</h3>
+         <p><a href="..\index.html">Home</a></p>
+         <p><a href="../pages/gallery.html">Gallery</a></p>
+        
+         <p><a href="../pages/blog.html">Blogs</a></p>
+          <p><a href="../pages/about us.html">About</a></p>
+           <p><a href="../pages/contact.html">Contact</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Resources</h3>
+        <p><a href="../pages/help center.html">Help Center</a></p>
+         <p><a href="../pages/guideline.html">Guidelines</a></p>
+         <p><a href="../pages/forum.html">Forum</a></p>
+         <p><a href="../pages/terms.html">Term Policy</a></p>
+         <p><a href="../pages/footer page.html">Developer API</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Join our community</h3>
+        <a href="https://www.facebook.com/"><img src="../images/social-facebook-white.png" /></a>
+        <a href="https://www.instagram.com/"><img src="../images/social-instagram-white.png" /></a>
+        <a href="https://www.titter.com/"><img src="../images/social-twitter-white.png" /></a>
+        <a href="https://www.steam.com/"><img src="../images/social-steam-white.png" /></a>
+        <a href="https://www.reddit.com/"><img src="../images/social-reddit-whitepng.png" /></a>
+        <h4>Our Mobile Apps</h4>
+        <a href="http://pngimg.com/imgs/fruits/apple/"><img src="../images/download-apple.png" class="img"></a>
+        <a href="https://play.google.com/store?hl=en"><img src="../images/download-google.png" class="img"></a>
+       
+        </div>
+        
+     </div>
+     
+      <br><br><hr>
+      
+      <div class="row row1">
+       <p>Copyright © 2015-2018 ijji, Inc. All rights reserved. About Us |Terms of Use|Privacy Policy| Press|TANGO LINE Token</p>
+      <a href="https://usa.visa.com/pay-with-visa/find-card/apply-credit-card"><img src="../images/icon_payment_logos.png" /></a>
+      </div>
+     
+    </div>
+   </footer>
+     
+   
+   
+
+</body>
+</html>

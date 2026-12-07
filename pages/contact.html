@@ -1,0 +1,365 @@
+﻿<!doctype html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="icon" type="../images/t.png" href="../images/t.png" sizes="20x20" />
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</head>
+
+<link rel="stylesheet" href="contact.css">
+
+<body>
+
+<nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header head1">
+     <a href="..\index.html"> <img src="../images/modal logo.png"></a>
+    </div>
+    <ul class="nav navbar-nav menu">
+      <li><a href="..\index.html" >Home</a></li>
+      <li><a href="../pages/gallery.html">Gallery</a></li>
+      <li><a href="../pages/compare.html">Compare</a></li>
+      
+      <li class="dropdown">
+        <a class="dropdown-toggle" data-toggle="dropdown" href="#">Brands
+        <span class="caret"></span></a>
+        <ul class="dropdown-menu min">
+          <li><a href="../pages/sony brand.html">Sony</a></li>
+          <li><a href="../pages/xbox brand.html">Xbox</a></li>
+          <li><a href="../pages/sega brand.html">Sega</a></li>
+          <li><a href="../pages/Nintendo brands.html">Nintendo</a></li>
+        </ul>
+      </li>
+      <li><a href="../pages/blog.html">Blogs</a></li>
+      <li><a href="../pages/about us.html">About</a></li>
+      <li class="active"><a href="../pages/contact.html">Contact</a></li>
+      
+    </ul>
+   
+  <div class="A3">
+   <button type="button" class="btn btn-primary button"  data-toggle="modal" data-target="#myModal" ><span class="glyphicon glyphicon-log-in"></span> Login</button>
+</div>
+
+    
+  </div>
+</nav>
+
+ 
+ <div class="container">
+  <!-- Trigger the modal with a button -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header head">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <img src="../images/modal logo.png">
+           <h3>Sign in</h3>
+           <h4>to continue to gmail</h4>
+        </div>
+        <div class="modal-body body">
+         <div class="container">
+         <h6><b>Email or Password</b></h6>
+          <form class="fom">
+    <div class="input-group">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-user"></i></span>
+      <input id="email" type="email" class="form-control" name="email" placeholder="Email" style="width:400px;" required>
+    </div>
+    <div class="input-group" style="margin-top:20px;">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-lock"></i></span>
+      <input id="password"  type="password" class="form-control" name="password" placeholder="Password" style="width:400px;">
+    </div>
+    <br>
+    
+  </form>
+  
+    
+    <p class="para">Not your computer? Use Guest mode to sign in privately.</p>
+  
+         </div>
+        </div>
+
+
+        
+        <div class="modal-footer foot">
+        <div class="col-sm-3 A3">
+           
+          </div>
+        
+          <div class="col-sm-3 A3">
+           
+          </div>
+          <div class="col-sm-3 A3">
+           
+          </div>
+        
+        <div class="col-sm-3 A3">
+         <button type="button" class="btn btn-default" data-dismiss="modal" onclick="abc()">Sign in</button>
+         </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+ 
+ <script>
+            function abc() {
+                location.href = "../pages/membership.html";}
+      </script>
+
+
+
+
+<div class="ah">
+<div class="container">
+ <div class="row r1">
+<h1> Contact us </h1>
+
+ <div class="col-sm-10 a6">
+ <section class="sec1">
+ 
+<h2><b>Contact Form</b></h2>
+<div class="container-fluid">
+
+  <form class="form-horizontal for">
+    <div class="form-group">
+      <label class="control-label col-sm-2" for="email" Style="color:white;">Email:</label>
+      <div class="col-sm-10">
+        <input type="email" class="form-control" id="myInput" onfocus="focusFunction()" onblur="blurFunction()" placeholder="Enter email" style="margin-left:30px;  width:400px">
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="control-label col-sm-2" for="pwd" Style="color:white;">Password:</label>
+      <div class="col-sm-10">          
+        <input type="password" class="form-control" id="myInput" onfocus="focusFunction()" onblur="blurFunction()" placeholder="Enter password" style="margin-left:30px;  width:400px">
+      </div>
+    </div>
+    
+    <div class="form-group">
+   <label class="control-label col-sm-2" for="email" Style="color:white;">Comments:</label>
+   <div class="col-sm-10">
+  <textarea class="control-label" rows="6" id="comment" style="margin-left:30px;  width:400px"></textarea>
+  </div>
+</div>
+
+    <div class="form-group">        
+      <div class="col-sm-offset-2 col-sm-10">
+        <div class="checkbox">
+          <label Style="color:white; margin-left:30px;" ><input type="checkbox" > Remember me</label>
+        </div>
+      </div>
+    </div>
+    <div class="form-group">        
+      <div class="col-sm-offset-2 col-sm-10">
+        <button type="submit" class="btn btn-default"  style="margin-left:30px;">Submit</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+
+</section>
+ 
+ </div>
+ 
+</div>
+</div>
+</div>
+
+   <script>
+// Focus = Changes the background color of input to yellow
+function focusFunction() {
+    document.getElementById("myInput").style.background = "yellow";
+}
+
+// No focus = Changes the background color of input to red
+function blurFunction() {
+    document.getElementById("myInput").style.background = "red";
+}
+</script>
+<div class="container bootstrap snippets">
+      
+<div class="row text-center" style="margin-top:100px;">
+        
+<div class="col-sm-4">
+          
+<div class="contact-detail-box">
+            
+<i class="fa fa-th fa-3x text-colored"></i>
+
+ <img src="../images/sms_text_protocol_message-512.png" height=100 width=100>           
+<h4 style="font-family:algerian;">Get In Touch</h4>
+            
+<abbr title="Phone">P:</abbr> (58) 414-357.61.81<br>
+            
+E: <a href="mailto:tangolinevideogames@gmail.com" class="text-muted">Tangolinevideogames@email.com</a>
+          
+</div>
+        
+</div><!-- end col -->
+
+
+ <div class="col-sm-4">
+          
+<div class="contact-detail-box">
+            
+<i class="fa fa-map-marker fa-3x text-colored"></i>
+            
+<img src="../images/map-location-png.png" height=100 width=100>
+<h4 style="font-family:algerian;">Our Location</h4>
+
+            
+<address>
+            
+Tangolinevideogames.com<br>
+1716 Ginesi Drive, Unit D<br>
+Freehold, NJ 07728<br>
+          
+</address>
+          
+</div>
+        
+</div><!-- end col -->
+
+
+<div class="col-sm-4">
+          
+<div class="contact-detail-box">
+          
+  <i class="fa fa-book fa-3x text-colored"></i>
+            
+ <img src="../images/Occupations-Technical-Support-Representative-Male-Light-icon.png" height=100 width=100> 
+<h4 style="font-family:algerian;">24x7 Support</h4>
+
+            
+<p>Tangoline video games selling.</p>
+            
+<h4 class="text-muted">1234 567 890</h4>
+          
+</div>
+        
+</div><!-- end col -->
+
+      
+</div>
+      
+<!-- end row -->	
+  </div>
+
+<div class="container-fluid">
+<div class="row hidden-sm">
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.987691070874!2d67.02396231431538!3d24.864269984052108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e6c5ef30aed%3A0x50a70ce40401b175!2sGames4u!5e0!3m2!1sen!2s!4v1538674032997" width="100%" height="350" frameborder="0" style="border:0" allowfullscreen id="gcd"></iframe> 			
+</div>
+</div>
+
+
+
+<table class="table table-striped" style="margin-top:20px;" id="bcd">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Names</th>
+      <th scope="col">Email</th>
+      <th scope="col">Contact no.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td><b>Sumaira Nadeem</b></td>
+      <td>nsumairanadeem10017@gmail.com</b></td>
+      <td>+999-000-9</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td><b>Ahmed Naseem</b></td>
+      <td>Ahmednaseem595@gmail.com</td>
+      <td>+90990-0000-9</td>
+    </tr>
+   <tr>
+      <th scope="row">3</th>
+      <td><b>Bilal Naseem</b></td>
+      <td>bilalnaseem00011@gmail.com</td>
+      <td>+90990-0000-9</td>
+    </tr>
+ <tr>
+      <th scope="row">4</th>
+      <td><b>Talha Adil</b></td>
+      <td>talhaadil3331@gmail.com</td>
+      <td>+90990-0000-9</td>
+    </tr>
+  </td>
+</table>
+</div>
+
+    <div class="art">
+   <div class="container">
+    <div class="row">
+     
+     </div>
+     </div>
+   </div>
+   
+    
+   <footer>
+    <div class="container">
+     <div class="row">
+        <div class="col-sm-3 a3">
+         <a href="..\index.html"><img src="../images/A LOGO.png" class="img1"></a>
+        </div>
+        <div class="col-sm-3 a3">
+         <h3>Go TO</h3>
+         <p><a href="..\index.html">Home</a></p>
+         <p><a href="../pages/gallery.html">Gallery</a></p>
+        
+         <p><a href="../pages/blog.html">Blogs</a></p>
+          <p><a href="../pages/about us.html">About</a></p>
+           <p><a href="../pages/contact.html">Contact</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Resources</h3>
+        <p><a href="../pages/help center.html">Help Center</a></p>
+         <p><a href="../pages/guideline.html">Guidelines</a></p>
+         <p><a href="../pages/forum.html">Forum</a></p>
+         <p><a href="../pages/terms.html">Term Policy</a></p>
+         <p><a href="../pages/footer page.html">Developer API</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Join our community</h3>
+        <a href="https://www.facebook.com/"><img src="../images/social-facebook-white.png" /></a>
+        <a href="https://www.instagram.com/"><img src="../images/social-instagram-white.png" /></a>
+        <a href="https://www.titter.com/"><img src="../images/social-twitter-white.png" /></a>
+        <a href="https://www.steam.com/"><img src="../images/social-steam-white.png" /></a>
+        <a href="https://www.reddit.com/"><img src="../images/social-reddit-whitepng.png" /></a>
+        <h4>Our Mobile Apps</h4>
+        <a href="http://pngimg.com/imgs/fruits/apple/"><img src="../images/download-apple.png" class="img"></a>
+        <a href="https://play.google.com/store?hl=en"><img src="../images/download-google.png" class="img"></a>
+       
+        </div>
+        
+     </div>
+     
+      <br><br><hr>
+      
+      <div class="row row1">
+       <p>Copyright © 2015-2018 ijji, Inc. All rights reserved. About Us |Terms of Use|Privacy Policy| Press|TANGO LINE Token</p>
+      <a href="https://usa.visa.com/pay-with-visa/find-card/apply-credit-card"><img src="../images/icon_payment_logos.png" /></a>
+      </div>
+     
+    </div>
+   </footer>
+</body>
+</html>

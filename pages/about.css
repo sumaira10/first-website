@@ -1,0 +1,449 @@
+
+
+.navbar{
+	height:100px;
+	border:none;
+	border-radius:none;
+	
+}
+
+
+.navbar .head1{
+	height:100px;
+	
+	
+}
+
+.navbar .head1 img{
+	width:30x;
+	height:50px;
+	margin-top:25px;
+	margin-left:15px;
+
+	
+	
+}
+
+.navbar .menu{
+	
+	
+}
+
+
+.navbar .menu{
+	margin-top:25px;
+	margin-left:80px;
+	
+}
+
+.navbar .menu li{
+	
+	width:100px;
+	height:50px;
+	line-height:50px;
+	
+	
+	
+}
+
+.navbar .menu li a{
+	color: white;
+    display: block;
+    border: 1px solid #145656;
+    text-align: center;
+    background-color: #138182d1;
+	-webkit-transition:all ease-in-out 1s;
+}
+
+.navbar .menu li a:hover{
+	
+	color:#145656;
+	 border: 1px solid #145656;
+	-webkit-transition:all ease-in-out 1s;
+}
+
+.navbar .menu li .min{
+	
+}
+
+.navbar .menu li .min li{
+	margin-top:-5px;
+	
+}
+
+.navbar .menu li .min li a{
+	border:none;
+	width:158px;
+	height:60px;
+	line-height:50px;
+	display:block;
+	text-align:center;
+	-webkit-transition:all ease-in-out 1s;
+	;
+}
+
+.navbar .menu li .min li a:hover{
+	background-color:#FFF;
+	color:#145656;
+	-webkit-transition:all ease-in-out 1s;
+}
+
+
+
+.navbar .A3{
+margin-top:25px;
+
+
+	
+}
+
+.navbar .A3 .button{
+	width:150px;
+	height:50px;
+	background-color:#3b579d;
+	border:1px solid #3b579d;
+	box-shadow:1px 1px 2px #000;
+	-webkit-transition:all ease-in-out 1s;
+	margin-left:30px;
+	
+}
+
+.navbar .A3 .button:hover{
+	color:#3b579d;
+	border:2px solid #3b579d;
+	background-color:white;
+	-webkit-transition:all ease-in-out 1s;
+	 box-shadow:1px 1px 4px #000;
+	
+}
+
+
+.banner{
+	margin-top:-21px;
+	
+}
+
+.head{
+	height:200px;
+}
+
+.head img{
+	widht:100px;
+	height:80px;
+	margin-left:100px;
+}
+
+.head h3{
+	text-align:center;
+	padding-top:10px;
+	
+}
+
+.head h4{
+	text-align:center;
+	padding-top:5px;
+	
+}
+
+.body{
+height:300px;	
+	padding-top:20px;
+}
+
+.body h6{
+	color:#51758c;
+	padding-bottom:20px;
+}
+
+.body p a{
+	text-decoration:none;
+	color:#51758c;
+	
+}
+
+.body .para{
+	padding-top:20px;
+	
+}
+
+.foot{
+	
+	
+}
+
+.foot .A3{
+	margin-left:-10px;
+	
+}
+
+.foot .A3 p{
+	margin-left:-60px;
+	
+}
+
+.foot .A3 p a{
+	text-decoration:none;
+	color:#51758c;
+}
+
+.foot .A3 button{
+	background-color: #ef4b24;
+    color: white;
+	-webkit-transition:all ease-in-out 1s;
+		
+}
+.foot .A3 button:hover{
+	
+	background-color:white;
+	border:1px solid #ef4b24;
+	color: #ef4b24;
+	-webkit-transition:all ease-in-out 1s;
+	
+}	
+	
+
+
+@charset "utf-8";
+/* CSS Document */
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-image {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/anvil-oblivion.jpg");
+  height: 600px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+.hero-text button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 10px 25px;
+  color: black;
+  background-color: #138182d1;
+  text-align: center;
+  cursor: pointer;
+}
+
+.hero-text button:hover {
+  background-color: #555;
+  color: white;
+}
+
+.col-sm-12{
+	    
+	}
+
+.col-sm-12 h1{
+	text-align: center;
+    font-size: 114px;
+	font-family: Berlin Sans FB;
+	}
+	
+.col-sm-12 h4{
+	text-align: center;
+    font-size: 27px;
+    margin-top: 92px;
+	font-family: Forte;
+	}
+	
+.col-sm-12 p{
+    text-align: center;
+    margin-bottom: 85px;
+	color:#666;
+	font-size: 19px;
+	font-family: Adobe Caslon Pro Bold;
+}
+
+	
+.n1 .row{
+height:250px;
+
+}
+
+.row .col-sm-4{
+	
+	}
+	
+.row .col-sm-4 h1{
+	text-align: center;
+    font-size: 66px;
+	font-family:"Arial Black", Gadget, sans-serif;
+	color:#04244ca1;;
+}
+.row .col-sm-4 h3{
+	text-align: center;
+    font-family: cursive;
+    color: #1f1a1eb0;
+	}	
+	
+.cplc h1{
+	text-align: center;
+    font-size: 74px;
+	font-family: Franklin Gothic Heavy;
+	
+}
+
+.cplc{
+height:550px;	
+	
+}
+
+.row .col-sm-4 h4{
+	text-align: center;
+    font-size: 28px;
+    font-family: Lucida Calligraphy;
+	}
+	
+.row .col-sm-4 p{
+	text-align: center;
+	font-size: 16px;
+	font-family: Adobe Caslon Pro Bold;
+	}
+		
+.cplc .row .t3{
+	margin-top: 100px;
+	border-style: outset;
+	}
+	
+		
+.cplc .row .t3 h4{
+	text-align: center;
+    font-size: 27px;
+	font-size: 29px;
+    font-family: Brush Script Std;
+	}
+	
+.cplc .row .t3 p{
+	text-align: center;
+	font-family: Adobe Caslon Pro;
+	}
+	
+.hidden-sm .col-sm-12{
+	
+	}
+		
+.col-sm-6 .p1{
+	margin-top: 11pc;
+    font-size: 56px;
+    height: 293px;
+    font-family: Brush Script Std;
+    color: white;
+	}
+
+
+
+.art{
+	height:40px;
+	background-color:#232323;
+
+}
+
+
+footer{
+	height:450px;
+	background-color:#080808d1;
+	
+	
+}
+
+footer .a3{
+	
+	
+}
+
+footer .a3 .img1{
+	width:300px;
+	height:200px;
+	margin-top:50px;
+	margin-left:-60px;
+	
+}
+
+footer .a3 h3{
+	color:white;
+	font-family: sans-serif;
+	
+}
+
+footer .a3 p{
+	
+	line-height:25px;
+	
+}
+
+footer .a3 p a{
+	color:#ccc;
+	text-decoration:none;
+	font-size:14px;
+	
+}
+
+footer .a3 p a:hover{
+	text-decoration:underline;
+	color:#ccc;
+	
+}
+
+footer .a3 a img{
+	widht:45px;
+	height:45px;
+	
+}
+
+footer .a3 h4{
+	color:white;
+	font-size:24px;
+	margin-top:70px;
+}
+
+footer .a3 a .img{
+	width:120px;
+	height:40px;
+	margin-top:10px;
+	
+}
+
+
+footer .row1{
+	
+}
+
+footer .row1 p{
+	color:white;
+	font-size:12px;
+	margin-left:40px;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}
+
+footer .row1 a{
+	text-decoration:none;
+	color:white;
+}
+
+footer .row1 a:hover{
+	color:white;
+	text-decoration:underline;
+		
+}
+
+footer .row1 img{
+	width:600px;
+	margin-left:40px;
+}

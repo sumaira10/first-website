@@ -1,0 +1,937 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Gallery</title>
+<link rel="icon" type="../images/t.png" href="../images/t.png" sizes="20x20" />
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+<link rel="icon" type="../images/t.png" href="../images/t.png" sizes="20x20">
+<link rel="stylesheet" href="../pages/gallery.css">
+</head>
+ 
+ <body>
+
+ <nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header head1">
+     <a href="..\index.html"> <img src="../images/modal logo.png"></a>
+    </div>
+    <ul class="nav navbar-nav menu">
+      <li><a href="..\index.html" >Home</a></li>
+      <li class="active"><a href="../pages/gallery.html">Gallery</a></li>
+      <li><a href="../pages/compare.html">Compare</a></li>
+      
+      <li class="dropdown">
+        <a class="dropdown-toggle" data-toggle="dropdown" href="#">Brands
+        <span class="caret"></span></a>
+        <ul class="dropdown-menu min">
+          <li><a href="../pages/sony brand.html">Sony</a></li>
+          <li><a href="../pages/xbox brand.html">Xbox</a></li>
+          <li><a href="../pages/sega brand.html">Sega</a></li>
+          <li><a href="../pages/Nintendo brands.html">Nintendo</a></li>
+        </ul>
+      </li>
+      <li><a href="../pages/blog.html">Blogs</a></li>
+      <li><a href="../pages/about us.html">About</a></li>
+      <li><a href="../pages/contact.html">Contact</a></li>
+      
+    </ul>
+   
+  <div class="A3">
+   <button type="button" class="btn btn-primary button"  data-toggle="modal" data-target="#myModal" ><span class="glyphicon glyphicon-log-in"></span> Login</button>
+</div>
+
+    
+  </div>
+</nav>
+
+
+ <div class="container">
+  <!-- Trigger the modal with a button -->
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header head">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <img src="../images/modal logo.png">
+           <h3>Sign in</h3>
+           <h4>to continue to gmail</h4>
+        </div>
+        <div class="modal-body body">
+         <div class="container">
+         <h6><b>Email or Password</b></h6>
+          <form class="fom">
+    <div class="input-group">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-user"></i></span>
+      <input id="email" type="email" class="form-control" name="email" placeholder="Email" style="width:400px;" required>
+    </div>
+    <div class="input-group" style="margin-top:20px;">
+      <span class="input-group-addon"><i class="glyphicon glyphicon-lock"></i></span>
+      <input id="password"  type="password" class="form-control" name="password" placeholder="Password" style="width:400px;">
+    </div>
+    <br>
+    
+  </form>
+  
+    
+    <p class="para">Not your computer? Use Guest mode to sign in privately.</p>
+  
+         </div>
+        </div>
+
+
+        
+        <div class="modal-footer foot">
+        <div class="col-sm-3 A3">
+           
+          </div>
+        
+          <div class="col-sm-3 A3">
+           
+          </div>
+          <div class="col-sm-3 A3">
+           
+          </div>
+        
+        <div class="col-sm-3 A3">
+         <button type="button" class="btn btn-default" data-dismiss="modal" onclick="abc()">Sign in</button>
+         </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+ 
+ <script>
+            function abc() {
+                location.href = "../pages/membership.html";}
+      </script>
+
+
+  <div class="container"> 
+  <div class="row wrap">
+  <div class="col-sm-8">
+  <div id="myCarousel" class="carousel slide" data-ride="carousel">
+   
+
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner">
+      <div class="item active">
+        <img src="../images/c1.jpg" alt="Los Angeles" style="width:100%; height:450px;">
+      </div>
+
+      <div class="item">
+        <img src="../images/c2.jpg" alt="Chicago" style="width:100%; height:450px;">
+      </div>
+    
+      <div class="item">
+        <img src="../images/c3.jpg" alt="New york" style="width:100%; height:450px;">
+      </div>
+      
+       <div class="item">
+        <img src="../images/c4.jpg" alt="New york" style="width:100%; height:450px;">
+      </div>
+      
+       <div class="item">
+        <img src="../images/c5.jpg" alt="New york" style="width:100%; height:450px;">
+      </div>
+    </div>
+
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+  </div>
+  
+  <div class="col-sm-4">
+   <div class="sec">
+ 
+  <div id="myCarousel1" class="carousel slide" data-ride="carousel">
+  
+
+    <!-- Wrapper for slides -->
+    <div class="carousel-inner">
+      <div class="item active">
+        <img src="../images/MARIO.jpg" alt="Los Angeles" style="width:100%;  height:450px;">
+      </div>
+
+      <div class="item">
+        <img src="../images/2.jpg" alt="Chicago" style="width:100%;  height:450px;">
+      </div>
+    
+      <div class="item">
+        <img src="../images/spi.jpg" alt="New york" style="width:100% ; height:450px;">
+      </div>
+    </div>
+
+    <!-- Left and right controls -->
+    <a class="left carousel-control" href="#myCarousel1" data-slide="prev">
+      <span class="glyphicon glyphicon-chevron-left"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="right carousel-control" href="#myCarousel1" data-slide="next">
+      <span class="glyphicon glyphicon-chevron-right"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+</div>
+     </div>
+  </div>
+  </div>
+
+  <div class="container">
+  <div class="row wrapper">
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_5terre.jpg">
+      <img src="../images/co.jpg" alt="Counter Strike" width="600" height="400">
+    </a>
+    <img src="../images/co1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Counter Strike 1.6 Global offensive</span>
+     <p class="para"><a href="#" style="font-size:14px;cursor:pointer" onclick="openNav()">READ MORE</a></p>
+     <div id="myNav" class="overlay can">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <div class="overlay-content can1">
+    <h1>DISCRIPTION</h1>
+    <p>The series began on Windows in 1999 with the first game,<br> Counter-Strike. It was initially released as a modification<br> ("mod") for Half-Life and designed by Minh "Gooseman" Le<br> and Jess "Cliffe" Cliffe before the rights to the game's<br> intellectual property were acquired by Valve <br>Corporation, the developers of Half-Life.</p>
+  </div>
+</div>
+<script>
+function openNav() {
+  document.getElementById("myNav").style.height = "100%";
+}
+
+function closeNav() {
+  document.getElementById("myNav").style.height = "0%";
+}
+</script>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_forest.jpg">
+      <img src="../images/vo.jpg" alt="Forest" width="600" height="400">
+    </a>
+      <img src="../images/vo1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>GTA Voice City Underground</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav1()">READ MORE</a></p>
+         <div id="myNav1" class="overlay van">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav1()">&times;</a>
+  <div class="overlay-content van1">
+    <h1>DISCRIPTION</h1>
+    <p>Grand Theft Auto (GTA) is an action-adventure video game<br> series created by David Jones and Mike Dailly; the later <br>titles of which were created by brothers Dan and<br> Sam Houser, Leslie Benzies and Aaron Garbut. It is primarily <br>developed by Rockstar North (formerly DMA Design), and <br>published by Rockstar Games.</p>
+  </div>
+</div>
+    <script>
+function openNav1() {
+  document.getElementById("myNav1").style.height = "100%";
+}
+
+function closeNav1() {
+  document.getElementById("myNav1").style.height = "0%";
+}
+</script>
+
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_lights.jpg">
+      <img src="../images/ne.jpg" alt="Northern Lights" width="600" height="400">
+    </a>
+    <img src="../images/ne1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Need For Speed NO Limit</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav2()">READ MORE</a></p>
+     <div id="myNav2" class="overlay ban">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav2()">&times;</a>
+  <div class="overlay-content ban1">
+    <h1>DISCRIPTION</h1>
+    <p>The upcoming Need for Speed title that reboots the <br>racing series from EA and Ghost Games features <br>both a single-player and a multiplayer mode, although<br> the two companies are still unclear on whether <br>or not a permanent online connection is required to play<br> the title in any game type.</p>
+  </div>
+</div>
+    <script>
+function openNav2() {
+  document.getElementById("myNav2").style.height = "100%";
+}
+
+function closeNav2() {
+  document.getElementById("myNav2").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_mountains.jpg">
+      <img src="../images/u.jpg" alt="Mountains" width="600" height="400">
+    </a>
+    <img src="../images/cu1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Cue Club Expensive Shots</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav3()">READ MORE</a></p>
+     <div id="myNav3" class="overlay san">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav3()">&times;</a>
+     <div class="overlay-content san1">
+    <h1>DISCRIPTION</h1>
+    <p>Cue Club Review. Cue Club is a realistic and exciting<br> pool game that lets you test your skills against opponents<br> in a variety of games ranging from 8-ball to snooker.<br> Several modes let you face off against the computer, <br>go head-to-head against a friend, or hone your <br>skills and practice trick shots.</p>
+  </div>
+</div>
+    <script>
+function openNav3() {
+  document.getElementById("myNav3").style.height = "100%";
+}
+
+function closeNav3() {
+  document.getElementById("myNav3").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+</div>
+
+ <div class="row wrapper">
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_5terre.jpg">
+      <img src="../images/me.jpg" alt="Counter Strike" width="600" height="400">
+    </a>
+    <img src="../images/me1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Metal Slug Defence Action With Simple</span>
+     <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav4()">READ MORE</a></p>
+     <div id="myNav4" class="overlay fan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav4()">&times;</a>
+     <div class="overlay-content fan1">
+    <h1>DISCRIPTION</h1>
+    <p> Metal Slug (Metaru Suraggu), more commonly<br> known as simply Metal Slug, is a run <br>and gun video game developed and originally<br> released by Nazca Corporation and later<br> published by SNK. It was originally released in <br>1996 for the Neo Geo MVS arcade platform.</p>
+  </div>
+</div>
+    <script>
+function openNav4() {
+  document.getElementById("myNav4").style.height = "100%";
+}
+
+function closeNav4() {
+  document.getElementById("myNav4").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_forest.jpg">
+      <img src="../images/f0.jpg" alt="Forest" width="600" height="400">
+    </a>
+      <img src="../images/fo1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Football Fifa 2019 a Real Game</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav5()">READ MORE</a></p>
+     <div id="myNav5" class="overlay gan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav5()">&times;</a>
+     <div class="overlay-content gan1">
+    <h1>DISCRIPTION</h1>
+    <p> FIFA, also known as FIFA Football or FIFA Soccer, is a series<br> of association football video games or football simulator,<br> released annually by Electronic Arts under the EA Sports label<br>.A football match consists of two halves and each half is 45 minutes long.<br> Between the two halves, there is an interval, which is not<br> more than 15 minutes long. Stoppage time (also called injury time)<br> is the time added on at the end of each half at<br> the discretion of the referee.</p>
+  </div>
+</div>
+    <script>
+function openNav5() {
+  document.getElementById("myNav5").style.height = "100%";
+}
+
+function closeNav5() {
+  document.getElementById("myNav5").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_lights.jpg">
+      <img src="../images/da.jpg" alt="Northern Lights" width="600" height="400">
+    </a>
+    <img src="../images/da1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Darksider 3 is an Upcoming</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav6()">READ MORE</a></p>
+    <div id="myNav6" class="overlay wan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav6()">&times;</a>
+     <div class="overlay-content wan1">
+    <h1>DISCRIPTION</h1>
+    <p> Darksiders III is an action-adventure game. Players take control <br>of Fury, sister of War and Death, one of the Four of the<br> Apocalypse, from a third-person perspective.Darksiders 3<br> release date – when is it coming out? Darksiders 3 is set<br> to launch for PS4, Xbox One and PC on November 27, 2018. <br>A solid release date remains a mystery, although <br>we might hear more later this year.</p>
+  </div>
+</div>
+    <script>
+function openNav6() {
+  document.getElementById("myNav6").style.height = "100%";
+}
+
+function closeNav6() {
+  document.getElementById("myNav6").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_mountains.jpg">
+      <img src="../images/ma.jpg" alt="Mountains" width="600" height="400">
+    </a>
+    <img src="../images/ma1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Marrio is Best One Games</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav7()">READ MORE</a></p>
+     <div id="myNav7" class="overlay zan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav7()">&times;</a>
+     <div class="overlay-content zan1">
+    <h1>DISCRIPTION</h1>
+    <p>The brothers Mario and Luigi live in the Mushroom Kingdom,<br> where they must rescue Princess Toadstool (later called Princess Peach)<br>  from Bowser. The game consists of eight worlds, each with <br> four sub-levels.Mario Bros. was created by Shigeru Miyamoto and<br>  Gunpei Yokoi, two of the lead developers for the <br> video game Donkey Kong. In Donkey Kong, Mario dies if he <br> falls too far. ... He designed a prototype that had Mario <br> "jumping and bouncing around", which he was<br>  satisfied with.</p>
+  </div>
+</div>
+    <script>
+function openNav7() {
+  document.getElementById("myNav7").style.height = "100%";
+}
+
+function closeNav7() {
+  document.getElementById("myNav7").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+</div>
+
+ <div class="row wrapper">
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_5terre.jpg">
+      <img src="../images/ba.jpg" alt="Counter Strike" width="600" height="400">
+    </a>
+    <img src="../images/ba1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Batman Arkham is a Series of Games</span>
+     <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav8()">READ MORE</a></p>
+     <div id="myNav8" class="overlay yan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav8()">&times;</a>
+     <div class="overlay-content yan1">
+    <h1>DISCRIPTION</h1>
+    <p>Unlike most superheroes, Batman does not possess any superpowers;<br>rather, he relies on his genius intellect, physical prowess, martial arts abilities,<br> detective skills, science and technology, vast wealth,<br> intimidation, and indomitable will.e named himself Batman<br> because when he was small he was afraid of bats. <br>And how do you overcome fear by facing it. <br>So his fear was Bats and how did he over come it by facing<br> them hence he named himself Batman.</p>
+  </div>
+</div>
+    <script>
+function openNav8() {
+  document.getElementById("myNav8").style.height = "100%";
+}
+
+function closeNav8() {
+  document.getElementById("myNav8").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_forest.jpg">
+      <img src="../images/for.jpg" alt="Forest" width="600" height="400">
+    </a>
+      <img src="../images/for1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Forza Horizon4 world Racing Video Game</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav9()">READ MORE</a></p>
+    <div id="myNav9" class="overlay man">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav9()">&times;</a>
+     <div class="overlay-content man1">
+    <h1>DISCRIPTION</h1>
+    <p>Forza Horizon 4 is a racing video game set in an open<br> world environment based in a fictional representation<br> of United Kingdom and features over 450 licensed cars. <br>An update to the game on 25 October 2018 will feature a<br> route creator which enables players to<br> create their own races.</p>
+  </div>
+</div>
+    <script>
+function openNav9() {
+  document.getElementById("myNav9").style.height = "100%";
+}
+
+function closeNav9() {
+  document.getElementById("myNav9").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_lights.jpg">
+      <img src="../images/a.jpg" alt="Northern Lights" width="600" height="400">
+    </a>
+    <img src="../images/a1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Assassin's Creed Origins Video Game </span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav10()">READ MORE</a></p>
+     <div id="myNav10" class="overlay kan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav10()">&times;</a>
+    <div class="overlay-content kan1">
+    <h1>DISCRIPTION</h1>
+    <p>Assassin's Creed Origins is an action-adventure <br>stealth game played from a third-person perspective.<br> The player is able to take control of Senu and scout an area<br> in advance, highlighting enemies which will then<br> be visible when they return to controlling Bayek, <br>the game's main character.</p>
+  </div>
+</div>
+    <script>
+function openNav10() {
+  document.getElementById("myNav10").style.height = "100%";
+}
+
+function closeNav10() {
+  document.getElementById("myNav10").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_mountains.jpg">
+      <img src="../images/ro.jpg" alt="Mountains" width="600" height="400">
+    </a>
+    <img src="../images/ro1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Fortnite Battle Royal is Superb Video Game </span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav11()">READ MORE</a></p>
+    <div id="myNav11" class="overlay qan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav11()">&times;</a>
+    <div class="overlay-content qan1">
+    <h1>DISCRIPTION</h1>
+    <p>Fortnite Battle Royale is the completely free 100-player<br> PvP mode in Fortnite. One giant map. A battle bus. Fortnite<br> building skills and destructible environments combined <br>with intense PvP combat. The last one standing wins.Fortnite <br>Battle Royale is a player-versus-player battle royale game<br> for up to 100 players, playing alone or in squads of two to four.<br> Players airdrop from a "Battle Bus" that crosses the game's <br>map without any weapons.</p>
+  </div>
+</div>
+    <script>
+function openNav11() {
+  document.getElementById("myNav11").style.height = "100%";
+}
+
+function closeNav11() {
+  document.getElementById("myNav11").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+</div>
+
+ <div class="row wrapper">
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_5terre.jpg">
+      <img src="../images/dra.jpg" alt="Counter Strike" width="600" height="400">
+    </a>
+    <img src="../images/dra1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Dragon Warrior did it First</span>
+     <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav12()">READ MORE</a></p>
+     <div id="myNav12" class="overlay ean">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav12()">&times;</a>
+    <div class="overlay-content ean1">
+    <h1>DISCRIPTION</h1>
+    <p>Dragon Quest, published as Dragon Warrior in North America<br> until 2005, is a series of Japanese role-playing video games<br> created by Yuji Horii and his studio Armor Project.<br>Each Dragon Quest game in the main series is a role-playing<br> video game and features turn-based battles. <br>During battle, players can issue commands to the party and<br> then the characters and monsters will take <br>turns attacking each other.</p>
+  </div>
+</div>
+    <script>
+function openNav12() {
+  document.getElementById("myNav12").style.height = "100%";
+}
+
+function closeNav12() {
+  document.getElementById("myNav12").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_forest.jpg">
+      <img src="../images/ev.jpg" alt="Forest" width="600" height="400">
+    </a>
+      <img src="../images/ev1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>One of the Most Complex Games </span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav13()">READ MORE</a></p>
+     <div id="myNav13" class="overlay ran">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav13()">&times;</a>
+    <div class="overlay-content ran1">
+    <h1>DISCRIPTION</h1>
+    <p>Eve Online (stylised EVE Online) is a space-based,<br> persistent world massively multiplayer online<br> role-playing game (MMORPG) developed and published <br>by CCP Games....The game contains a total of <br>7,800 star systems that can be visited by players.</p>
+  </div>
+</div>
+    <script>
+function openNav13() {
+  document.getElementById("myNav13").style.height = "100%";
+}
+
+function closeNav13() {
+  document.getElementById("myNav13").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_lights.jpg">
+      <img src="../images/ca.jpg" alt="Northern Lights" width="600" height="400">
+    </a>
+    <img src="../images/ca1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span> But it Was the Game's Multiplayer</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav14()">READ MORE</a></p>
+    <div id="myNav14" class="overlay han">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav14()">&times;</a>
+    <div class="overlay-content han1">
+    <h1>DISCRIPTION</h1>
+    <p>Over the years, the series has extended with<br> releases such as Call of Duty: World at War, <br>Call of Duty: Modern Warfare 2, Call of Duty: Black Ops, <br>Call of Duty: Modern Warfare 3, Call of Duty: Black<br> Ops II, and Call of Duty: Ghosts. Games are played in<br> leagues like Major League Gaming.</p>
+  </div>
+</div>
+    <script>
+function openNav14() {
+  document.getElementById("myNav14").style.height = "100%";
+}
+
+function closeNav14() {
+  document.getElementById("myNav14").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_mountains.jpg">
+      <img src="../images/do.jpg" alt="Mountains" width="600" height="400">
+    </a>
+    <img src="../images/do1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Largely Similar to the First Doom</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav15()">READ MORE</a></p>
+    <div id="myNav15" class="overlay jan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav15()">&times;</a>
+    <div class="overlay-content jan1">
+    <h1>DISCRIPTION</h1>
+    <p>Mode(s) Single-player, multiplayer.<br> Doom is a first-person shooter video game <br>developed by id Software and published by Bethesda Softworks.<br> A reboot of the Doom franchise, it is the <br>fourth title in the main series and the first major<br> installment since Doom 3 in 2004.</p>
+  </div>
+</div>
+    <script>
+function openNav15() {
+  document.getElementById("myNav15").style.height = "100%";
+}
+
+function closeNav15() {
+  document.getElementById("myNav15").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+</div>
+
+ <div class="row wrapper">
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_5terre.jpg">
+      <img src="../images/le.jpg" alt="Counter Strike" width="600" height="400">
+    </a>
+    <img src="../images/le1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>100 million playing League of Legends</span>
+     <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav16()">READ MORE</a></p>
+      <div id="myNav16" class="overlay ian">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav16()">&times;</a>
+    <div class="overlay-content ian1">
+    <h1>DISCRIPTION</h1>
+    <p>League of Legends is a fast-paced, <br>competitive online game that blends the <br>speed and intensity of an RTS with RPG elements.<br> Two teams of powerful champions, each <br>with a unique design and playstyle, battle <br>head-to-head across multiple battlefields and game modes.</p>
+  </div>
+</div>
+    <script>
+function openNav16() {
+  document.getElementById("myNav16").style.height = "100%";
+}
+
+function closeNav16() {
+  document.getElementById("myNav16").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_forest.jpg">
+      <img src="../images/met.jpg" alt="Forest" width="600" height="400">
+    </a>
+      <img src="../images/met1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Bringing the Metal Gear Series into 3D</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav17()">READ MORE</a></p>
+    <div id="myNav17" class="overlay oan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav17()">&times;</a>
+    <div class="overlay-content oan1">
+    <h1>DISCRIPTION</h1>
+    <p>Metal Gear (Japanese:Hepburn: Metaru Gia) is the<br> name for a series of mecha in the Metal Gear series.<br> In the series, a Metal Gear is defined as a <br>bipedal nuclear weapons-equipped tank. <br>Usually each game has a new Metal Gear <br>with a different role.</p>
+  </div>
+</div>
+    <script>
+function openNav17() {
+  document.getElementById("myNav17").style.height = "100%";
+}
+
+function closeNav17() {
+  document.getElementById("myNav17").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_lights.jpg">
+      <img src="../images/ki.jpg" alt="Northern Lights" width="600" height="400">
+    </a>
+    <img src="../images/ki1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>The King of Fighter is the Most Popular Game</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav18()">READ MORE</a></p>
+    <div id="myNav18" class="overlay jhan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav18()">&times;</a>
+    <div class="overlay-content jhan1">
+    <h1>DISCRIPTION</h1>
+    <p> THE KING OF FIGHTERS '97 is a fighting game<br> released by SNK in 1997. Featuring popular characters <br>from FATAL FURY and ART OF FIGHTING, these fighters will<br> battle to determine who is the strongest.<br> The ADVANCED and EXTRA modes of gameplay offer an even <br>deeper level of tactics.</p>
+  </div>
+</div>
+    <script>
+function openNav18() {
+  document.getElementById("myNav18").style.height = "100%";
+}
+
+function closeNav18() {
+  document.getElementById("myNav18").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="img_mountains.jpg">
+      <img src="../images/nw.jpg" alt="Mountains" width="600" height="400">
+    </a>
+    <img src="../images/nw1.jpg" style="width:80px; height:100px; border:2px solid #FFF; margin-top:-70px; margin-left:30px;">
+    <div class="desc"><span>Need For Speed Famous Racing Game</span>
+    <p class="para"><a href="#"  style="font-size:14px;cursor:pointer" onclick="openNav19()">READ MORE</a></p>
+    <div id="myNav19" class="overlay shan">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav19()">&times;</a>
+    <div class="overlay-content shan1">
+    <h1>DISCRIPTION</h1>
+    <p>You play as either cops or illegal racers in<br> Need for Speed Rivals, which is an open-world title <br>set in fictional Redview County. Racers' rewards are tied to dodging <br>cops, driving as crazily as possible and capturing those stunts on video. Cops, of course, are trying to stop all of that.</p>
+  </div>
+</div>
+    <script>
+function openNav19() {
+  document.getElementById("myNav19").style.height = "100%";
+}
+
+function closeNav19() {
+  document.getElementById("myNav19").style.height = "0%";
+}
+</script>
+    </div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+</div>
+</div>
+
+	<div class="wall">
+  <div class="container">
+  <div class="con">
+    <div class="row">
+     <div class="col-sm-3 sec">
+     <img src="../images/tango line logo.png">
+     <h1><b>LOWEST PRICE<br>GUARANTEED!</b></h1>
+     <p>Unlock amazing discounts, loot points, giveaways and many more deals.</p><br><br><br><br>
+     <p class="p1"><a href="find out.html">Find Out</a></p>
+     </div>
+     
+   <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 sec2">
+    <div class="hovereffect">
+        <img class="img-responsive" src="../images/sec1.jpg" alt="" style="height:500px; transition:all ease 1s;">
+        <div class="overlay">
+           <h2>TAKKEN 3 GAME</h2>
+             <h4>Discription:</h4>
+             <p>Tekken 3 (Japanese) is a fighting game, the third installment in the Tekken series. It was released in arcades in 								  			March 1997, and for the PlayStation in 1998.</p>
+           <a class="info" href="readmore.html">read more</a>
+        </div>
+    </div>
+</div>
+     
+     <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 sec2">
+    <div class="hovereffect">
+        <img class="img-responsive" src="../images/sec2.jpg" alt="" style="height:500px; transition:all ease 1s;">
+        <div class="overlay">
+           <h2>BATMAN GAME</h2>
+            <h4>Discription:</h4>
+            <p>Batman: Arkham Knight is a 2015 action-adventure video game developed by Rocksteady Studios and published by Warner 			Bros.Batman: Arkham series.</p>
+           <a class="info" href="readmore1.html">read more</a>
+        </div>
+    </div>
+</div>
+     
+     <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 sec2">
+    <div class="hovereffect">
+        <img class="img-responsive" src="../images/angr.jpg" alt="" style="height:500px; transition:all ease 1s;">
+        <div class="overlay">
+           <h2>ANGRY BIRDS</h2>
+            <h4>Discription:</h4>
+            <p>The series has since expanded to include titles for dedicated video game consoles and for PCs. A sequel, titled Angry Birds 2, 			 was released in July 2015.</p>
+           <a class="info" href="readmore2.html">read more</a>
+        </div>
+    </div>
+</div>
+     
+    </div>
+  </div>
+  </div>
+ </div>
+ 
+   <div style="height:120px;"></div>
+   
+   <div class="con1">
+     <div class="container">
+       <div class="row">
+         <div class="col-sm-3 mouse">
+           <img src="../images/mouse1.jpg">
+           <h1><b>BestSeller in Electronics</b></h1>
+         </div>
+         
+         <div class="col-sm-9 keyboard">
+         <img src="../images/keyboard.png">
+         <div class="col-sm-3 section">
+          <img src="../images/bes.png">
+          <p>Talent wins games,but taemwork and intilligence wins champion.</p>
+          <p class="p2">7.00 <span>Eur</span></p>
+         </div>
+         <div class="col-sm-3 section">
+         <img src="../images/bes1.png">  
+          <p>Talent wins games,but taemwork and intilligence wins champion.</p>
+          <p class="p2">9.00 <span>Eur</span></p>
+          </div>
+         <div class="col-sm-3 section">
+         <img src="../images/bes2.png">
+          <p>Talent wins games,but taemwork and intilligence wins champion.</p>
+          <p class="p2">21.00 <span>Eur</span></p>
+         </div>
+         </div>
+       </div>
+       <p class="pop"><a href="load more.html">Load More</a></p>
+     </div>
+   </div>
+   
+    <div class="art">
+   <div class="container">
+    <div class="row">
+     
+     </div>
+     </div>
+   </div>
+   
+   <footer>
+    <div class="container">
+     <div class="row">
+        <div class="col-sm-3 a3">
+         <a href="..\index.html"><img src="../images/A LOGO.png" class="img1"></a>
+        </div>
+        <div class="col-sm-3 a3">
+         <h3>Go TO</h3>
+         <p><a href="..\index.html">Home</a></p>
+         <p><a href="../pages/gallery.html">Gallery</a></p>
+        
+         <p><a href="../pages/blog.html">Blogs</a></p>
+          <p><a href="../pages/about us.html">About</a></p>
+           <p><a href="../pages/contact.html">Contact</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Resources</h3>
+        <p><a href="../pages/help center.html">Help Center</a></p>
+         <p><a href="../pages/guideline.html">Guidelines</a></p>
+         <p><a href="../pages/forum.html">Forum</a></p>
+         <p><a href="../pages/terms.html">Term Policy</a></p>
+         <p><a href="../pages/footer page.html">Developer API</a></p>
+        </div>
+        <div class="col-sm-3 a3">
+        <h3>Join our community</h3>
+        <a href="https://www.facebook.com/"><img src="../images/social-facebook-white.png" /></a>
+        <a href="https://www.instagram.com/"><img src="../images/social-instagram-white.png" /></a>
+        <a href="https://www.titter.com/"><img src="../images/social-twitter-white.png" /></a>
+        <a href="https://www.steam.com/"><img src="../images/social-steam-white.png" /></a>
+        <a href="https://www.reddit.com/"><img src="../images/social-reddit-whitepng.png" /></a>
+        <h4>Our Mobile Apps</h4>
+        <a href="http://pngimg.com/imgs/fruits/apple/"><img src="../images/download-apple.png" class="img"></a>
+        <a href="https://play.google.com/store?hl=en"><img src="../images/download-google.png" class="img"></a>
+       
+        </div>
+        
+     </div>
+     
+      <br><br><hr>
+      
+      <div class="row row1">
+       <p>Copyright © 2015-2018 ijji, Inc. All rights reserved. About Us |Terms of Use|Privacy Policy| Press|TANGO LINE Token</p>
+      <a href="https://usa.visa.com/pay-with-visa/find-card/apply-credit-card"><img src="../images/icon_payment_logos.png" /></a>
+      </div>
+     
+    </div>
+   </footer>
+</body>
+</html>
