@@ -1,0 +1,939 @@
+*{
+	margin:0px;
+	padding:0px;
+}
+
+
+.navbar{
+	height:100px;
+	border:none;
+	border-radius:none;
+	
+}
+
+
+.navbar .head1{
+	height:100px;
+	
+	
+}
+
+.navbar .head1 img{
+	width:30x;
+	height:50px;
+	margin-top:25px;
+	margin-left:15px;
+
+	
+	
+}
+
+.navbar .menu{
+	
+	
+}
+
+
+.navbar .menu{
+	margin-top:25px;
+	margin-left:80px;
+	
+}
+
+.navbar .menu li{
+	
+	width:100px;
+	height:50px;
+	line-height:50px;
+	
+	
+	
+}
+
+.navbar .menu li a{
+	color: white;
+    display: block;
+    border: 1px solid #145656;
+    text-align: center;
+    background-color: #138182d1;
+	-webkit-transition:all ease-in-out 1s;
+}
+
+.navbar .menu li a:hover{
+	
+	color:#145656;
+	 border: 1px solid #145656;
+	-webkit-transition:all ease-in-out 1s;
+}
+
+.navbar .menu li .min{
+	
+}
+
+.navbar .menu li .min li{
+	margin-top:-5px;
+	
+}
+
+.navbar .menu li .min li a{
+	border:none;
+	width:158px;
+	height:60px;
+	line-height:50px;
+	display:block;
+	text-align:center;
+	-webkit-transition:all ease-in-out 1s;
+	;
+}
+
+.navbar .menu li .min li a:hover{
+	background-color:#FFF;
+	color:#145656;
+	-webkit-transition:all ease-in-out 1s;
+}
+
+
+
+.navbar .A3{
+margin-top:25px;
+
+
+	
+}
+
+.navbar .A3 .button{
+	width:150px;
+	height:50px;
+	background-color:#3b579d;
+	border:1px solid #3b579d;
+	box-shadow:1px 1px 2px #000;
+	-webkit-transition:all ease-in-out 1s;
+	margin-left:30px;
+	
+}
+
+.navbar .A3 .button:hover{
+	color:#3b579d;
+	border:2px solid #3b579d;
+	background-color:white;
+	-webkit-transition:all ease-in-out 1s;
+	 box-shadow:1px 1px 4px #000;
+	
+}
+
+
+.banner{
+	margin-top:-21px;
+	
+}
+
+.head{
+	height:200px;
+}
+
+.head img{
+	widht:100px;
+	height:80px;
+	margin-left:100px;
+}
+
+.head h3{
+	text-align:center;
+	padding-top:10px;
+	
+}
+
+.head h4{
+	text-align:center;
+	padding-top:5px;
+	
+}
+
+.body{
+height:300px;	
+	padding-top:20px;
+}
+
+.body h6{
+	color:#51758c;
+	padding-bottom:20px;
+}
+
+.body p a{
+	text-decoration:none;
+	color:#51758c;
+	
+}
+
+.body .para{
+	padding-top:20px;
+	
+}
+
+.foot{
+	
+	
+}
+
+.foot .A3{
+	margin-left:-10px;
+	
+}
+
+.foot .A3 p{
+	margin-left:-60px;
+	
+}
+
+.foot .A3 p a{
+	text-decoration:none;
+	color:#51758c;
+}
+
+.foot .A3 button{
+	background-color: #ef4b24;
+    color: white;
+	-webkit-transition:all ease-in-out 1s;
+		
+}
+.foot .A3 button:hover{
+	
+	background-color:white;
+	border:1px solid #ef4b24;
+	color: #ef4b24;
+	-webkit-transition:all ease-in-out 1s;
+	
+}
+
+
+.wrapper{
+	height:250px;
+}
+
+.wrapper section{
+	
+	width:550px;
+	height:120px;
+	margin-top:40px;
+	
+	
+	
+}
+.wrapper section img{
+	
+	width:550px;
+	height:120px;
+	margin-top:40px;
+	
+	
+	
+}
+
+.r1{
+	height:200px;
+	
+}
+
+.r1 h3{
+	font-family:calibri;
+	padding-left:14px;
+	
+}
+
+.r1 img{
+	border-radius:5px;
+	margin-top:15px;
+	width:270px;
+	height:50px;
+}
+
+div.gallery {
+    margin: 0px 5px;
+    border: 1px solid #ccc;
+    float: left;
+    width: 180px;
+	
+	
+}
+
+div.gallery:hover {
+    border: 1px solid #777;
+}
+
+div.gallery img {
+    width: 100%;
+    height: 200px;
+	
+}
+
+div.desc {
+    padding: 15px;
+    text-align: center;
+	background-color:white;
+	color:#3d9798;
+	
+}
+
+div.desc h4{
+	text-shadow:1px 1px 2px #000;
+	
+}
+
+div.desc p{
+margin-left:25px;
+margin-top:20px;
+	
+}
+
+div.desc p a{
+text-decoration:none;
+width:100px;
+height:40px;
+background-color:#3d9798;
+color:white;
+display:block;
+padding-top:10px;
+	-webkit-transition:all ease-in-out 1s;
+	box-shadow:1px 1px 2px#000;
+	font-size:14px;
+}
+div.desc p a:hover{
+
+  background-color:white;
+  color:#3d9798;
+  border:1px solid #3d9798;
+  -webkit-transition:all ease-in-out 1s;
+		box-shadow:1px 1px 2px#000;
+	
+}
+
+div .gal{
+	
+	margin-left:20px;
+}
+
+.co{
+	
+	height:550px;
+	background-color:#eeede9;
+	
+}
+
+.co section{
+	width:300px;
+	height:450px;
+	background-color:white;
+	border:1px solid grey;
+	
+	
+}
+
+.co section h2{
+	
+	padding-left:20px;
+	padding-top:20px;
+	
+}
+.co section img{
+	width:280px;
+	height:300px;
+	display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.co .a9{
+	
+	
+}
+
+.co .a9 p{
+	margin-left:20px;
+	margin-top:18px;
+	font-size:16px;
+	
+	
+}
+.co .a3{
+	
+	
+}
+.co .a3 p{
+	
+	text-align:right;
+	margin-top:40px;
+	margin-left:60px;
+	
+}
+
+.co .a3 p a{
+text-decoration:none;
+width:100px;
+height:40px;
+background-color:#3d9798;
+color:white;
+display:block;
+padding-right:15px;
+padding-top:8px;
+border-radius:5px;
+-webkit-transition:all ease-in-out 1s;
+box-shadow:1px 1px 2px#000;
+font-size:14px;
+	
+}
+
+.co .a3 p a:hover{
+	
+  background-color:white;
+  color:#3d9798;
+  border:1px solid #3d9798;
+  -webkit-transition:all ease-in-out 1s;
+		box-shadow:1px 1px 2px#000;
+	
+	
+}
+
+.article{
+	
+	height:550px;
+	background-color:#eeede9;
+	}
+
+.article .a3{
+	
+	
+}
+
+.article .a3 section{
+	width:260px;
+	height:500px;
+	background-color:white;
+	
+}
+
+.article .a3 section img{
+	width:240px;
+	height:180px;
+	display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article .a3 section h3{
+	
+	 margin-left:15px;
+	 color:#464646;
+	 font-weight:50;
+	 margin-bottom:-10px;
+	margin-top:40px;
+	
+}
+
+.article .a3 section p{
+	margin:20px 15px;
+	font-size:15px;
+	
+}
+
+.article .a3 section h5{
+	
+	text-align:right;
+	margin-right:20px;
+	
+	
+}
+
+.article .a3 section h5 a{
+	text-decoration:none;
+	color:#3d9798;
+}
+
+.art{
+	height:80px;
+	background-color:#232323;
+
+}
+
+
+
+footer{
+	height:450px;
+	background-color:#080808d1;
+	
+	
+}
+
+footer .a3{
+	
+	
+}
+
+footer .a3 .img1{
+	width:300px;
+	height:200px;
+	margin-top:50px;
+	margin-left:-60px;
+	
+}
+
+footer .a3 h3{
+	color:white;
+	font-family: sans-serif;
+	
+}
+
+footer .a3 p{
+	
+	line-height:25px;
+	
+}
+
+footer .a3 p a{
+	color:#ccc;
+	text-decoration:none;
+	font-size:14px;
+	
+}
+
+footer .a3 p a:hover{
+	text-decoration:underline;
+	color:#ccc;
+	
+}
+
+footer .a3 a img{
+	widht:45px;
+	height:45px;
+	
+}
+
+footer .a3 h4{
+	color:white;
+	font-size:24px;
+	margin-top:70px;
+}
+
+footer .a3 a .img{
+	width:120px;
+	height:40px;
+	margin-top:10px;
+	
+}
+
+
+footer .row1{
+	
+}
+
+footer .row1 p{
+	color:white;
+	font-size:12px;
+	margin-left:40px;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}
+
+footer .row1 a{
+	text-decoration:none;
+	color:white;
+}
+
+footer .row1 a:hover{
+	color:white;
+	text-decoration:underline;
+		
+}
+
+footer .row1 img{
+	width:600px;
+	margin-left:40px;
+}
+
+
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0, 0.9);
+    overflow-x: hidden;
+    transition: 0.5s;
+	
+}
+
+.overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.overlay a:hover, .overlay a:focus {
+    color: #f1f1f1;
+}
+
+.overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+}
+
+@media screen and (max-height: 450px) {
+  .overlay a {font-size: 20px}
+  .overlay .closebtn {
+    font-size: 40px;
+    top: 15px;
+    right: 35px;
+  }
+}
+
+.or{
+	background-image:url('images/co1.jpg');
+	background-size:cover;
+	
+}
+
+.orc{
+	
+	
+}
+
+.orc h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+}
+
+.or1{
+	background-image:url('images/zombie back.jpg');
+	background-size:cover;
+	
+}
+
+.orc1{
+	
+	
+}
+
+.orc1 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc1 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+}
+
+
+.or2{
+	background-image:url('images/bacl.png');
+	background-size:cover;
+	
+}
+
+.orc2{
+	
+	
+}
+
+.orc2 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc2 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+line-height:40px;	
+}
+
+
+.or3{
+	background-image:url('images/fif.jpg');
+	background-size:cover;
+	
+}
+
+.orc3{
+	
+	
+}
+
+.orc3 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc3 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+}
+
+.or4{
+	background-image:url('images/cricket%20back.jpg');
+	background-size:cover;
+	
+}
+
+.orc4{
+	
+	
+}
+
+.orc4 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc4 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+}
+
+
+.or5{
+	background-image:url('images/candy%20back.jpg');
+	background-size:cover;
+	
+}
+
+.orc5{
+	
+	
+}
+
+.orc5 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc5 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+}
+
+
+.or6{
+	background-image:url('images/snow%20back.jpg');
+	background-size:cover;
+	
+}
+
+.orc6{
+	
+	
+}
+
+.orc6 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc6 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+}
+
+
+.or7{
+	background-image:url('images/king%20back.png');
+	background-size:cover;
+	
+}
+
+.orc7{
+	
+	
+}
+
+.orc7 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc7 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+	
+}
+
+
+.or8{
+	background-image:url('images/ned.jpg');
+	background-size:cover;
+	
+}
+
+.orc8{
+	
+	
+}
+
+.orc8 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc8 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+	
+}
+
+
+.or9{
+	background-image:url('images/tekken%20back.jpg');
+	background-size:cover;
+	
+}
+
+.orc9{
+	
+	
+}
+
+.orc9 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc9 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+	
+}
+
+
+.or10{
+	background-image:url('images/bubble.jpg');
+	background-size:cover;
+	
+}
+
+.orc10{
+	
+	
+}
+
+.orc10 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc10 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+	
+}
+
+
+.or11{
+	background-image:url('images/metal back.jpg');
+	background-size:cover;
+	
+}
+
+.orc11{
+	
+	
+}
+
+.orc11 h1{
+	color:white;
+	border-bottom:dotted;
+	padding-bottom:30px;
+	
+}
+
+.orc11 p{
+	color:white;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", sans-serif;
+	font-size:20px;
+	text-align:center;
+	padding-top:20px;
+	line-height:40px;
+	
+}
