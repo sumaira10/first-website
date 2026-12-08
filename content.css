@@ -1,0 +1,81 @@
+*{
+	
+padding:0px;
+margin:0px;	
+	
+}
+
+.tri{
+	
+
+	width:100%;
+	height:650px;
+	
+}
+
+.tri img{
+	
+width:1330px;
+height:650px;	
+position:relative;
+	
+}
+
+.tri h1{
+	position:absolute;
+	z-index:1;
+	left: 508px;
+    top: 46px;
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:60px;
+}
+
+.animated{
+
+ -webki-animation-duration:1s;
+animation-duration:1s;
+-webkit-animation-fill-mode:both;
+animation-fill-mode:both;
+
+
+}
+
+.animated.infinite{
+
+-webkit-animation-iterationb-count:infinite;
+animation-iterationb-count:infinite;
+
+}
+
+@-webkit-keyframes fadeInDown {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+  }
+
+  to {
+    opacity: 1;
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fadeInDown {
+  -webkit-animation-name: fadeInDown;
+  animation-name: fadeInDown;
+}
